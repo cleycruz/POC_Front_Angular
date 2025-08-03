@@ -1,0 +1,303 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# ===================================
+# ANGULAR SPECIFIC
+# ===================================
+
+# Angular compiled output
+/dist/
+/tmp/
+/out-tsc/
+# Only exists if Bazel was run
+/bazel-out/
+
+# Angular cache and build files
+/.angular/
+/.angular/cache/
+.ng_pkg_build_metadata
+*.log
+
+# Angular e2e
+/e2e/*.js
+/e2e/*.map
+
+# ===================================
+# NODE.JS / NPM / YARN
+# ===================================
+
+# Dependencies
+/node_modules/
+jspm_packages/
+
+# Package manager files
+package-lock.json
+yarn.lock
+.pnpm-store/
+.yarn/
+.pnp.*
+
+# NPM cache
+.npm
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Output of 'npm pack'
+*.tgz
+
+# ===================================
+# DEVELOPMENT TOOLS
+# ===================================
+
+# IDEs and editors
+/.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===================================
+# TESTING & COVERAGE
+# ===================================
+
+# Test coverage
+/coverage/
+*.lcov
+.nyc_output
+/junit.xml
+
+# Test results
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# ===================================
+# LOGS & DEBUGGING
+# ===================================
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Profiling files
+chrome-profiler-events*.json
+
+# ===================================
+# SYSTEM FILES
+# ===================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+
+# ===================================
+# CACHE & TEMPORARY FILES
+# ===================================
+
+# TypeScript cache
+*.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+# Sass cache
+/.sass-cache/
+
+# Various cache directories
+.cache/
+.parcel-cache/
+.tmp/
+.temp/
+
+# Connection files
+/connect.lock
+/libpeerconnection.log
+
+# Optional REPL history
+.node_repl_history
+
+# ===================================
+# ENVIRONMENT & CONFIGURATION
+# ===================================
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration files (add specific ones you want to ignore)
+.vscode/settings.json
+.vscode/launch.json
+
+# ===================================
+# BUILD TOOLS & BUNDLERS
+# ===================================
+
+# Webpack
+.webpack/
+
+# Parcel
+.parcel-cache/
+
+# Next.js (if used with Angular Universal)
+.next/
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+
+# Gatsby
+.cache/
+public/
+
+# Vuepress
+.vuepress/dist/
+
+# Serverless Framework
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# ===================================
+# DATABASES & EXTERNAL SERVICES
+# ===================================
+
+# DynamoDB Local files
+.dynamodb/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ===================================
+# MISC TOOLS & UTILITIES
+# ===================================
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Microbundle cache
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional stylelint cache
+.stylelintcache
+
+# SvelteKit build output (if applicable)
+.svelte-kit
+
+# ===================================
+# ANGULAR SPECIFIC ADDITIONS
+# ===================================
+
+# Angular Ivy cache
+.angular/cache/
+
+# Angular build output variations
+dist/
+build/
+
+# Angular service worker
+ngsw-config.json.template
+
+# Angular Universal
+/dist-server/
+
+# ===================================
+# TYPESCRIPT & DEVELOPMENT
+# ===================================
+
+# TypeScript incremental compilation
+*.tsbuildinfo
+
+# TypeScript declaration map files
+*.d.ts.map
+
+# Source map files (uncomment if you don't want to track them)
+# *.map
+
+# ===================================
+# SECURITY & SENSITIVE DATA
+# ===================================
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Certificate files
+*.pem
+*.key
+*.crt
+
+# Firebase config (if using Firebase)
+.firebaserc
+firebase-debug.log
+.firebase/
+
+# ===================================
+# PERFORMANCE & MONITORING
+# ===================================
+
+# Bundle analyzer
+stats.json
+webpack-bundle-analyzer-report.html
+
+# Lighthouse reports
+lighthouse-report.html
+
+# Performance budget
+budget.json
+
+# ===================================
+# END OF GITIGNORE
+# ===================================
